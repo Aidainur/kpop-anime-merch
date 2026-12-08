@@ -1,0 +1,8 @@
+Checked result: K-pop revenue in week 4 (November 23-29).
+November 25 - Poster: 450 som
+November 25 - Album: 3,200 som
+November 27 - Poster: 900 som
+November 29 - Photocard set: 250 som
+Calculation:
+450 + 3,200 + 900 + 250 = 4,800 som.
+Result: The calculated amount matches the value in `report.xlsx` (By week, week 4). No difference was found.
