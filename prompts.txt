@@ -1,0 +1,19 @@
+PROMPTS USED (tool: Claude, chat window)
+
+Task 2 - data
+Create data.csv with at least 30 rows, using exactly my columns: date, product, fandom, category, quantity, revenue_som.
+One row = one sale in a K-pop and anime merch shop. Secret problem: K-pop sales fall sharply in the last week of the month.
+Prices must look real in som.
+
+Task 3 - Excel report
+Write report.py that reads data.csv and saves report.xlsx with a summary table by category (K-pop, Anime) with a total,
+a header row, and money in som with a column name that says so. Add a second sheet with revenue by week.
+
+Task 4 - chart
+Make chart.png, a bar chart of revenue by week for K-pop and Anime. The title must state the conclusion.
+
+Task 5 - alert
+Add a rule to report.py that finds the K-pop drop and writes it to alerts.txt.
+
+Task 7 - GitHub
+Prepare README.md: startup name, one-line pitch, how to run the code, and the chart as a picture.
